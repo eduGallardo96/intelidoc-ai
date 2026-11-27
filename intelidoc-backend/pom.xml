@@ -110,6 +110,25 @@
             <scope>test</scope>
         </dependency>
 
+        <!-- Tests: Integración de Spring Boot con Testcontainers -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-testcontainers</artifactId>
+            <scope>test</scope>
+        </dependency>
+        <!-- Soporte JUnit 5 en Testcontainers 2.x (Spring Boot 4) -->
+        <dependency>
+            <groupId>org.testcontainers</groupId>
+            <artifactId>testcontainers-junit-jupiter</artifactId>
+            <scope>test</scope>
+        </dependency>
+        <!-- Módulo Kafka en Testcontainers 2.x (Spring Boot 4) -->
+        <dependency>
+            <groupId>org.testcontainers</groupId>
+            <artifactId>testcontainers-kafka</artifactId>
+            <scope>test</scope>
+        </dependency>
+
     </dependencies>
 
     <build>
